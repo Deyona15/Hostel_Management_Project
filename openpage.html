@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif; 
+	  background-image:url("log.webp");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+
+    }
+	 .welcome-text {
+      background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent black background */
+      padding: 20px;
+      border-radius: 10px; /* Optional: Rounded corners for better appearance */
+    }
+	.welcome-text {
+      font-size: 3em;
+	  font-family:Algerian;
+	  color:white;
+    }
+	 
+    
+    .submit-button {
+      display: block;
+      width: 200px; /* Set the width of the button */
+      height: 40px; /* Set the height of the button */
+      margin: 0 auto; /* Center the button horizontally */
+      background-color: #4CAF50; /* Green */
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .submit-button:hover {
+      background-color: #45a049; /* Darker green on hover */
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="welcome-text">
+   <img align="left" src="mary.jpg" width="400" height="500" >
+       <h1>WELCOME TO ST.MARIA'S WOMENS HOSTEL</h2>
+    
+    <form action="registration.php" method="post">
+   
+     <button type="submit" class="submit-button">NEXT</button>
+     
+    </form>
+
+  </div>
+
+</body>
+</html>
